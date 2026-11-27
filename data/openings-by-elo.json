@@ -1,0 +1,865 @@
+{
+  "title": "Chess Opening Move Frequencies by Elo Rating Band (400 to 2000+)",
+  "source": "Derived from Lichess Open Database (CC0), Rapid & Blitz games, positions with >= 500 games",
+  "curatedBy": "MEI Group (FifouApp) — Fifou Openings",
+  "website": "https://fifouopenings.com",
+  "allOpeningsCatalog": {
+    "en": "https://fifouopenings.com/en/openings/",
+    "fr": "https://fifouopenings.com/fr/ouvertures/",
+    "es": "https://fifouopenings.com/es/aperturas/"
+  },
+  "updatedAt": "2026-11-27",
+  "eloBands": [
+    "400-699",
+    "700-999",
+    "1000-1199",
+    "1200-1599",
+    "1600-1999",
+    "2000+"
+  ],
+  "openingsCount": 10,
+  "openings": [
+    {
+      "id": "italienne",
+      "name": {
+        "en": "Italian Game",
+        "fr": "Partie italienne",
+        "es": "Apertura italiana"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.e4 e5 2.Nf3 Nc6 3.Bc4",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/italian-game",
+        "fr": "https://fifouopenings.com/fr/ouvertures/partie-italienne",
+        "es": "https://fifouopenings.com/es/aperturas/apertura-italiana"
+      },
+      "replies": [
+        {
+          "move": "3...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 41.2,
+            "700-999": 35.8,
+            "1000-1199": 30.6,
+            "1200-1599": 29.9,
+            "1600-1999": 34.2,
+            "2000+": 50
+          }
+        },
+        {
+          "move": "3...Bc5",
+          "san": "Bc5",
+          "frequenciesPct": {
+            "400-699": 23.3,
+            "700-999": 25.3,
+            "1000-1199": 30.4,
+            "1200-1599": 34.1,
+            "1600-1999": 38.8,
+            "2000+": 39.3
+          }
+        },
+        {
+          "move": "3...h6",
+          "san": "h6",
+          "frequenciesPct": {
+            "400-699": 9.9,
+            "700-999": 16.6,
+            "1000-1199": 17.2,
+            "1200-1599": 12.9,
+            "1600-1999": 6,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...d6",
+          "san": "d6",
+          "frequenciesPct": {
+            "400-699": 6.8,
+            "700-999": 6.6,
+            "1000-1199": 7.2,
+            "1200-1599": 7.4,
+            "1600-1999": 5.9,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...Be7",
+          "san": "Be7",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": 6.1,
+            "2000+": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "espagnole",
+      "name": {
+        "en": "Ruy Lopez",
+        "fr": "Partie espagnole",
+        "es": "Apertura española"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.e4 e5 2.Nf3 Nc6 3.Bb5",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/ruy-lopez",
+        "fr": "https://fifouopenings.com/fr/ouvertures/partie-espagnole",
+        "es": "https://fifouopenings.com/es/aperturas/apertura-espanola"
+      },
+      "replies": [
+        {
+          "move": "3...d6",
+          "san": "d6",
+          "frequenciesPct": {
+            "400-699": 9.9,
+            "700-999": 18.9,
+            "1000-1199": 28.8,
+            "1200-1599": 29.3,
+            "1600-1999": 18.3,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...a6",
+          "san": "a6",
+          "frequenciesPct": {
+            "400-699": 24.2,
+            "700-999": 19.3,
+            "1000-1199": 17.9,
+            "1200-1599": 21.2,
+            "1600-1999": 33.9,
+            "2000+": 52.5
+          }
+        },
+        {
+          "move": "3...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 31.8,
+            "700-999": 24.8,
+            "1000-1199": 17.1,
+            "1200-1599": 15.4,
+            "1600-1999": 16.2,
+            "2000+": 28.3
+          }
+        },
+        {
+          "move": "3...Bc5",
+          "san": "Bc5",
+          "frequenciesPct": {
+            "400-699": 10.8,
+            "700-999": 11.1,
+            "1000-1199": 12,
+            "1200-1599": 13.4,
+            "1600-1999": 14.9,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...Nge7",
+          "san": "Nge7",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": 5.5,
+            "1000-1199": 7.2,
+            "1200-1599": 6.3,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...Nd4",
+          "san": "Nd4",
+          "frequenciesPct": {
+            "400-699": 5.3,
+            "700-999": 6.3,
+            "1000-1199": 5.9,
+            "1200-1599": 5.3,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...f5",
+          "san": "f5",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": 5.2
+          }
+        }
+      ]
+    },
+    {
+      "id": "sicilienne",
+      "name": {
+        "en": "Sicilian Defense",
+        "fr": "Défense sicilienne",
+        "es": "Defensa siciliana"
+      },
+      "repertoireSide": "Black",
+      "startingMoves": "1.e4 c5",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/sicilian-defense",
+        "fr": "https://fifouopenings.com/fr/ouvertures/defense-sicilienne",
+        "es": "https://fifouopenings.com/es/aperturas/defensa-siciliana"
+      },
+      "replies": [
+        {
+          "move": "2.Nf3",
+          "san": "Nf3",
+          "frequenciesPct": {
+            "400-699": 33.1,
+            "700-999": 42.9,
+            "1000-1199": 48.9,
+            "1200-1599": 51.2,
+            "1600-1999": 54.9,
+            "2000+": 65.5
+          }
+        },
+        {
+          "move": "2.Bc4",
+          "san": "Bc4",
+          "frequenciesPct": {
+            "400-699": 18.4,
+            "700-999": 17.7,
+            "1000-1199": 15,
+            "1200-1599": 11.2,
+            "1600-1999": 5.8,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2.d4",
+          "san": "d4",
+          "frequenciesPct": {
+            "400-699": 12,
+            "700-999": 10.7,
+            "1000-1199": 8.2,
+            "1200-1599": 7.7,
+            "1600-1999": 8,
+            "2000+": 6.1
+          }
+        },
+        {
+          "move": "2.Nc3",
+          "san": "Nc3",
+          "frequenciesPct": {
+            "400-699": 10.7,
+            "700-999": 8.3,
+            "1000-1199": 7.6,
+            "1200-1599": 8,
+            "1600-1999": 10.4,
+            "2000+": 13.1
+          }
+        },
+        {
+          "move": "2.c3",
+          "san": "c3",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": 6,
+            "1200-1599": 6.9,
+            "1600-1999": 7.6,
+            "2000+": 7.1
+          }
+        },
+        {
+          "move": "2.f4",
+          "san": "f4",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": 6.5,
+            "1600-1999": 5.5,
+            "2000+": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "carokann",
+      "name": {
+        "en": "Caro-Kann Defense",
+        "fr": "Défense Caro-Kann",
+        "es": "Defensa Caro-Kann"
+      },
+      "repertoireSide": "Black",
+      "startingMoves": "1.e4 c6",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/caro-kann-defense",
+        "fr": "https://fifouopenings.com/fr/ouvertures/defense-caro-kann",
+        "es": "https://fifouopenings.com/es/aperturas/defensa-caro-kann"
+      },
+      "replies": [
+        {
+          "move": "2.d4",
+          "san": "d4",
+          "frequenciesPct": {
+            "400-699": 28.9,
+            "700-999": 34.7,
+            "1000-1199": 39.3,
+            "1200-1599": 43.9,
+            "1600-1999": 55,
+            "2000+": 67.8
+          }
+        },
+        {
+          "move": "2.Nf3",
+          "san": "Nf3",
+          "frequenciesPct": {
+            "400-699": 29,
+            "700-999": 32.3,
+            "1000-1199": 31.8,
+            "1200-1599": 29,
+            "1600-1999": 21.7,
+            "2000+": 13.2
+          }
+        },
+        {
+          "move": "2.Bc4",
+          "san": "Bc4",
+          "frequenciesPct": {
+            "400-699": 13.8,
+            "700-999": 11.8,
+            "1000-1199": 9.5,
+            "1200-1599": 6.9,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2.Nc3",
+          "san": "Nc3",
+          "frequenciesPct": {
+            "400-699": 9.2,
+            "700-999": 7.3,
+            "1000-1199": 6.6,
+            "1200-1599": 6.8,
+            "1600-1999": 7.6,
+            "2000+": 8.7
+          }
+        },
+        {
+          "move": "2.f4",
+          "san": "f4",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": 5.2,
+            "1600-1999": null,
+            "2000+": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "francaise",
+      "name": {
+        "en": "French Defense",
+        "fr": "Défense française",
+        "es": "Defensa francesa"
+      },
+      "repertoireSide": "Black",
+      "startingMoves": "1.e4 e6",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/french-defense",
+        "fr": "https://fifouopenings.com/fr/ouvertures/defense-francaise",
+        "es": "https://fifouopenings.com/es/aperturas/defensa-francesa"
+      },
+      "replies": [
+        {
+          "move": "2.d4",
+          "san": "d4",
+          "frequenciesPct": {
+            "400-699": 25.6,
+            "700-999": 33,
+            "1000-1199": 40.2,
+            "1200-1599": 45.3,
+            "1600-1999": 56.8,
+            "2000+": 72.6
+          }
+        },
+        {
+          "move": "2.Nf3",
+          "san": "Nf3",
+          "frequenciesPct": {
+            "400-699": 34.2,
+            "700-999": 35.2,
+            "1000-1199": 32.3,
+            "1200-1599": 28.7,
+            "1600-1999": 21,
+            "2000+": 9.9
+          }
+        },
+        {
+          "move": "2.Bc4",
+          "san": "Bc4",
+          "frequenciesPct": {
+            "400-699": 8.4,
+            "700-999": 7.3,
+            "1000-1199": 6.3,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2.Nc3",
+          "san": "Nc3",
+          "frequenciesPct": {
+            "400-699": 8.4,
+            "700-999": 6.8,
+            "1000-1199": 6.2,
+            "1200-1599": 5.9,
+            "1600-1999": 5.5,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2.e5",
+          "san": "e5",
+          "frequenciesPct": {
+            "400-699": 5.6,
+            "700-999": 5.3,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2.f4",
+          "san": "f4",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": 5.8,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2.d3",
+          "san": "d3",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": 5.9
+          }
+        }
+      ]
+    },
+    {
+      "id": "ecossaise",
+      "name": {
+        "en": "Scotch Game",
+        "fr": "Partie écossaise",
+        "es": "Apertura escocesa"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.e4 e5 2.Nf3 Nc6 3.d4",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/scotch-game",
+        "fr": "https://fifouopenings.com/fr/ouvertures/partie-ecossaise",
+        "es": "https://fifouopenings.com/es/aperturas/apertura-escocesa"
+      },
+      "replies": [
+        {
+          "move": "3...exd4",
+          "san": "exd4",
+          "frequenciesPct": {
+            "400-699": 45,
+            "700-999": 61.8,
+            "1000-1199": 78.2,
+            "1200-1599": 84.2,
+            "1600-1999": 88.6,
+            "2000+": 95.7
+          }
+        },
+        {
+          "move": "3...d6",
+          "san": "d6",
+          "frequenciesPct": {
+            "400-699": 15.4,
+            "700-999": 11.9,
+            "1000-1199": 7.4,
+            "1200-1599": 5.7,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 11.1,
+            "700-999": 6.5,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...f6",
+          "san": "f6",
+          "frequenciesPct": {
+            "400-699": 7.2,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...d5",
+          "san": "d5",
+          "frequenciesPct": {
+            "400-699": 5.7,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "partie_viennoise",
+      "name": {
+        "en": "Vienna Game",
+        "fr": "Partie viennoise",
+        "es": "Apertura vienesa"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.e4 e5 2.Nc3",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/vienna-game",
+        "fr": "https://fifouopenings.com/fr/ouvertures/partie-viennoise",
+        "es": "https://fifouopenings.com/es/aperturas/apertura-vienesa"
+      },
+      "replies": [
+        {
+          "move": "2...Nc6",
+          "san": "Nc6",
+          "frequenciesPct": {
+            "400-699": 26.6,
+            "700-999": 32.2,
+            "1000-1199": 37.6,
+            "1200-1599": 39.8,
+            "1600-1999": 43.1,
+            "2000+": 39.7
+          }
+        },
+        {
+          "move": "2...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 34.4,
+            "700-999": 31.7,
+            "1000-1199": 27.3,
+            "1200-1599": 26.7,
+            "1600-1999": 29.9,
+            "2000+": 49
+          }
+        },
+        {
+          "move": "2...d6",
+          "san": "d6",
+          "frequenciesPct": {
+            "400-699": 7.9,
+            "700-999": 9.1,
+            "1000-1199": 11.2,
+            "1200-1599": 11.7,
+            "1600-1999": 9.6,
+            "2000+": null
+          }
+        },
+        {
+          "move": "2...Bc5",
+          "san": "Bc5",
+          "frequenciesPct": {
+            "400-699": 10.7,
+            "700-999": 9.6,
+            "1000-1199": 9.9,
+            "1200-1599": 9.8,
+            "1600-1999": 8.1,
+            "2000+": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "gdr",
+      "name": {
+        "en": "Queen’s Gambit Declined",
+        "fr": "Gambit dame refusé",
+        "es": "Gambito de dama rehusado"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.d4 d5 2.c4 e6 3.Nc3",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/queen-s-gambit-declined",
+        "fr": "https://fifouopenings.com/fr/ouvertures/gambit-dame-refuse",
+        "es": "https://fifouopenings.com/es/aperturas/gambito-de-dama-rehusado"
+      },
+      "replies": [
+        {
+          "move": "3...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 30.7,
+            "700-999": 41.2,
+            "1000-1199": 49.3,
+            "1200-1599": 55.2,
+            "1600-1999": 60.5,
+            "2000+": 57.7
+          }
+        },
+        {
+          "move": "3...Bb4",
+          "san": "Bb4",
+          "frequenciesPct": {
+            "400-699": 11.8,
+            "700-999": 14.4,
+            "1000-1199": 14.7,
+            "1200-1599": 11.6,
+            "1600-1999": 5.7,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...dxc4",
+          "san": "dxc4",
+          "frequenciesPct": {
+            "400-699": 24.8,
+            "700-999": 16.9,
+            "1000-1199": 10.9,
+            "1200-1599": 8.1,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...c5",
+          "san": "c5",
+          "frequenciesPct": {
+            "400-699": 8.1,
+            "700-999": 10,
+            "1000-1199": 8.7,
+            "1200-1599": 6.4,
+            "1600-1999": 5.1,
+            "2000+": 9.4
+          }
+        },
+        {
+          "move": "3...c6",
+          "san": "c6",
+          "frequenciesPct": {
+            "400-699": 7.9,
+            "700-999": 7.4,
+            "1000-1199": 8.6,
+            "1200-1599": 11.2,
+            "1600-1999": 15.1,
+            "2000+": 12.3
+          }
+        },
+        {
+          "move": "3...Nc6",
+          "san": "Nc6",
+          "frequenciesPct": {
+            "400-699": 9.6,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...Be7",
+          "san": "Be7",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": null,
+            "2000+": 6
+          }
+        }
+      ]
+    },
+    {
+      "id": "slave",
+      "name": {
+        "en": "Slav Defense",
+        "fr": "Défense slave",
+        "es": "Defensa eslava"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.d4 d5 2.c4 c6 3.Nc3",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/slav-defense",
+        "fr": "https://fifouopenings.com/fr/ouvertures/defense-slave",
+        "es": "https://fifouopenings.com/es/aperturas/defensa-eslava"
+      },
+      "replies": [
+        {
+          "move": "3...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 38.7,
+            "700-999": 44.5,
+            "1000-1199": 47.3,
+            "1200-1599": 51.9,
+            "1600-1999": 64.1,
+            "2000+": 80.5
+          }
+        },
+        {
+          "move": "3...Bf5",
+          "san": "Bf5",
+          "frequenciesPct": {
+            "400-699": 12.5,
+            "700-999": 18.6,
+            "1000-1199": 20.2,
+            "1200-1599": 16.5,
+            "1600-1999": 7.3,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...e6",
+          "san": "e6",
+          "frequenciesPct": {
+            "400-699": 14.8,
+            "700-999": 15.2,
+            "1000-1199": 16.6,
+            "1200-1599": 17.4,
+            "1600-1999": 17.5,
+            "2000+": 10.9
+          }
+        },
+        {
+          "move": "3...dxc4",
+          "san": "dxc4",
+          "frequenciesPct": {
+            "400-699": 20.9,
+            "700-999": 12.7,
+            "1000-1199": 8.1,
+            "1200-1599": 7,
+            "1600-1999": 5.7,
+            "2000+": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "gda",
+      "name": {
+        "en": "Queen’s Gambit Accepted",
+        "fr": "Gambit dame accepté",
+        "es": "Gambito de dama aceptado"
+      },
+      "repertoireSide": "White",
+      "startingMoves": "1.d4 d5 2.c4 dxc4 3.e4",
+      "urls": {
+        "en": "https://fifouopenings.com/en/openings/queen-s-gambit-accepted",
+        "fr": "https://fifouopenings.com/fr/ouvertures/gambit-dame-accepte",
+        "es": "https://fifouopenings.com/es/aperturas/gambito-de-dama-aceptado"
+      },
+      "replies": [
+        {
+          "move": "3...e6",
+          "san": "e6",
+          "frequenciesPct": {
+            "400-699": 15.5,
+            "700-999": 18.8,
+            "1000-1199": 22.7,
+            "1200-1599": 23.5,
+            "1600-1999": 17.3,
+            "2000+": null
+          }
+        },
+        {
+          "move": "3...b5",
+          "san": "b5",
+          "frequenciesPct": {
+            "400-699": 11.3,
+            "700-999": 18.9,
+            "1000-1199": 20.4,
+            "1200-1599": 17.7,
+            "1600-1999": 14,
+            "2000+": 15.3
+          }
+        },
+        {
+          "move": "3...e5",
+          "san": "e5",
+          "frequenciesPct": {
+            "400-699": 9.8,
+            "700-999": 12.3,
+            "1000-1199": 14.7,
+            "1200-1599": 17.3,
+            "1600-1999": 28.9,
+            "2000+": 48.1
+          }
+        },
+        {
+          "move": "3...Nc6",
+          "san": "Nc6",
+          "frequenciesPct": {
+            "400-699": 24.2,
+            "700-999": 18.5,
+            "1000-1199": 14.6,
+            "1200-1599": 12.8,
+            "1600-1999": 9.3,
+            "2000+": 6.8
+          }
+        },
+        {
+          "move": "3...Nf6",
+          "san": "Nf6",
+          "frequenciesPct": {
+            "400-699": 22.4,
+            "700-999": 17.4,
+            "1000-1199": 14.1,
+            "1200-1599": 13.5,
+            "1600-1999": 13.8,
+            "2000+": 16.8
+          }
+        },
+        {
+          "move": "3...c5",
+          "san": "c5",
+          "frequenciesPct": {
+            "400-699": null,
+            "700-999": null,
+            "1000-1199": null,
+            "1200-1599": null,
+            "1600-1999": 5.5,
+            "2000+": 8.1
+          }
+        }
+      ]
+    }
+  ]
+}
