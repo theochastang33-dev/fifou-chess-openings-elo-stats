@@ -1,5 +1,7 @@
 # Chess Opening Move Frequencies by Elo Rating (400 to 2000+)
 
+![What Opponents Actually Play: 1000 vs. 2000+ Elo](./assets/lichess_blog_cover_en_1600x900.png)
+
 Open-data sample comparing **what online chess players actually play at club and intermediate ratings (400–1599 Elo)** versus **advanced ratings (2000+ Elo)** across **10 classic chess openings**, measured on Lichess Rapid and Blitz games (positions with at least 500 games).
 
 Curated from the opening trees of **[Fifou Openings](https://fifouopenings.com)** (published by **MEI Group / FifouApp**), a free iPhone and Android chess opening trainer that adapts opponent replies to the exact move frequencies of your Elo bracket rather than grandmaster-only book lines.
