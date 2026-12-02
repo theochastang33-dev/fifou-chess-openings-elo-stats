@@ -10,6 +10,9 @@ Curated from the empirical trees and benchmarks of **[Fifou Openings](https://fi
 - **2,000-position Human AI vs. Weakened Engine study**: [English](https://training.fifouopenings.com/en/play-chess-ai-at-your-elo-400-2000) · [Français](https://training.fifouopenings.com/fr/jouer-echecs-ia-vrai-elo-400-2000) · [Español](https://training.fifouopenings.com/es/jugar-ajedrez-ia-nivel-elo-400-2000)
 - **Fifou Openings (Repertoire Trainer)**: [App Store (iOS)](https://apps.apple.com/app/id6828783151) · [Google Play (Android)](https://play.google.com/store/apps/details?id=com.fifouopenings)
 - **Fifou Training (Play Human-Like Chess AI)**: [App Store (iOS)](https://apps.apple.com/app/id6831631397) · [Google Play (Android)](https://play.google.com/store/apps/details?id=com.fifoutraining)
+- **Published Lichess.org Community Studies (`@Naatsh`)**:
+  - [Book Theory vs. Reality: What 1000–1200 Elo Players Actually Play in the Italian](https://lichess.org/@/Naatsh/blog/book-theory-vs-reality-what-1000-1200-elo-players-actually-play-in-the-italian/NiRgV23h)
+  - [Why "Weakened" Chess Engines Feel Fake: Testing Human-Trained AI vs. Nerfed Engines Across 2,000 Club Positions](https://lichess.org/@/Naatsh/blog/why-weakened-chess-engines-feel-fake-testing-human-trained-ai-vs-nerfed-engi/0feY1bLZ)
 - **Machine-readable CC0 files in this repository**:
   - Opening frequencies: [`data/openings-by-elo.csv`](./data/openings-by-elo.csv) · [`data/openings-by-elo.json`](./data/openings-by-elo.json)
   - Human-calibrated AI vs. weakened engine benchmark: [`data/human-ai-vs-nerfed-engine.csv`](./data/human-ai-vs-nerfed-engine.csv) · [`data/human-ai-vs-nerfed-engine.json`](./data/human-ai-vs-nerfed-engine.json)
