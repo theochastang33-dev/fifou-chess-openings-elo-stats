@@ -1,0 +1,5 @@
+elo_bracket,positions_tested,human_ai_top1_pct,human_ai_top3_pct,weakened_engine_top1_pct,weakened_engine_top3_pct,top1_gain_pts
+400-699,500,69.4,86.4,35.4,55,34
+700-999,500,72.4,81.8,37.8,49.2,34.6
+1000-1199,500,71.8,81.6,38.8,52.8,33
+1200-1599,500,70.2,79,39.4,51.6,30.8

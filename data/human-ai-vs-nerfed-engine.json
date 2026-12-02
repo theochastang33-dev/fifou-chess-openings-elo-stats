@@ -1,0 +1,224 @@
+{
+  "dataset": "Human-Calibrated Chess AI (Maia 2 + Lichess Elo Books) vs Weakened Classical Engine",
+  "license": "CC0-1.0",
+  "publisher": "MEI Group (FifouApp)",
+  "apps": {
+    "fifouTraining": {
+      "website": "https://training.fifouopenings.com",
+      "appStore": "https://apps.apple.com/app/id6831631397",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.fifoutraining"
+    },
+    "fifouOpenings": {
+      "website": "https://fifouopenings.com",
+      "appStore": "https://apps.apple.com/app/id6828783151",
+      "googlePlay": "https://play.google.com/store/apps/details?id=com.fifouopenings"
+    }
+  },
+  "totalPositions": 2000,
+  "brackets": [
+    {
+      "eloBracket": "400-699",
+      "positionsTested": 500,
+      "humanCalibratedAiTop1Pct": 69.4,
+      "humanCalibratedAiTop3Pct": 86.4,
+      "weakenedClassicalEngineTop1Pct": 35.4,
+      "weakenedClassicalEngineTop3Pct": 55,
+      "top1GainPoints": 34,
+      "sampleDisagreements": [
+        {
+          "fen": "r1b1kb1r/ppB2ppp/2n1pn2/3p4/3P4/8/PPP1PPPP/R2QKBNR b KQkq - 0 1",
+          "humain": {
+            "uci": "f8b4",
+            "pct": 35
+          },
+          "ordi": "e6e5"
+        },
+        {
+          "fen": "rn1qkb1r/pp2pppp/2p2n2/3p4/4P3/2N2Q1P/PPPP1PP1/R1B1KB1R w KQkq - 0 1",
+          "humain": {
+            "uci": "e4d5",
+            "pct": 28
+          },
+          "ordi": "d2d4"
+        },
+        {
+          "fen": "rnbqkbnr/pp3ppp/4p3/2pp4/3P4/2N1P3/PPP2PPP/R1BQKBNR w KQkq d6 0 1",
+          "humain": {
+            "uci": "d4c5",
+            "pct": 33
+          },
+          "ordi": "a2a3"
+        },
+        {
+          "fen": "r1bqk2r/pppp1ppp/2n2n2/4p3/1bB1P3/2NP1N2/PPP2PPP/R1BQK2R b KQkq - 0 1",
+          "humain": {
+            "uci": "b4c3",
+            "pct": 42
+          },
+          "ordi": "d7d5"
+        },
+        {
+          "fen": "rn1qkb1r/pp2pppp/2p2n2/3p3b/3P4/3BPP2/PPP3PP/RNBQK1NR w KQkq - 0 1",
+          "humain": {
+            "uci": "g2g4",
+            "pct": 64
+          },
+          "ordi": "g1e2"
+        }
+      ]
+    },
+    {
+      "eloBracket": "700-999",
+      "positionsTested": 500,
+      "humanCalibratedAiTop1Pct": 72.4,
+      "humanCalibratedAiTop3Pct": 81.8,
+      "weakenedClassicalEngineTop1Pct": 37.8,
+      "weakenedClassicalEngineTop3Pct": 49.2,
+      "top1GainPoints": 34.6,
+      "sampleDisagreements": [
+        {
+          "fen": "rnbqk2r/pp2ppbp/2pp1np1/3P2B1/4P3/2N5/PPP2PPP/R2QKBNR w KQkq - 0 1",
+          "humain": {
+            "uci": "g5f6",
+            "pct": 23
+          },
+          "ordi": "d1d2"
+        },
+        {
+          "fen": "rnb1k1nr/pppp1ppp/3q4/2bN4/3pPB2/5N2/PPP2PPP/R2QKB1R b KQkq - 0 1",
+          "humain": {
+            "uci": "d6c6",
+            "pct": 51
+          },
+          "ordi": "d6g6"
+        },
+        {
+          "fen": "rnbqr1k1/ppp1bppp/5n2/3p2B1/3P4/2N5/PPP1QPPP/2KR1BNR w - - 0 1",
+          "humain": {
+            "uci": "e2f3",
+            "pct": 21
+          },
+          "ordi": "e2d2"
+        },
+        {
+          "fen": "rn1qkb1r/pp2pppp/2p2n2/3p1b2/2PP4/2N1P3/PP3PPP/R1BQKBNR w KQkq - 0 1",
+          "humain": {
+            "uci": "g1f3",
+            "pct": 49
+          },
+          "ordi": "c4d5"
+        },
+        {
+          "fen": "r3kbnr/pp1b1ppp/1q2p3/3pP3/3n4/3B1N2/PP3PPP/RNBQ1RK1 w kq - 0 1",
+          "humain": {
+            "uci": "f3d4",
+            "pct": 65
+          },
+          "ordi": "a2a4"
+        }
+      ]
+    },
+    {
+      "eloBracket": "1000-1199",
+      "positionsTested": 500,
+      "humanCalibratedAiTop1Pct": 71.8,
+      "humanCalibratedAiTop3Pct": 81.6,
+      "weakenedClassicalEngineTop1Pct": 38.8,
+      "weakenedClassicalEngineTop3Pct": 52.8,
+      "top1GainPoints": 33,
+      "sampleDisagreements": [
+        {
+          "fen": "rn1qkb1r/1bp2ppp/p3pn2/1p6/3P4/2NBPN2/PP3PPP/R1BQK2R w KQkq - 0 1",
+          "humain": {
+            "uci": "e1g1",
+            "pct": 61
+          },
+          "ordi": "d1e2"
+        },
+        {
+          "fen": "r3k2r/ppp1qppp/2nb1n2/7b/8/2N1PN1P/PPP1BPP1/R1BQK2R w KQkq - 0 1",
+          "humain": {
+            "uci": "e1g1",
+            "pct": 42
+          },
+          "ordi": "f3d4"
+        },
+        {
+          "fen": "r1b4r/pp1k1ppp/8/2bNP3/4n3/4P3/PPP2PPP/R3KBNR b KQ - 0 1",
+          "humain": {
+            "uci": "d7e6",
+            "pct": 25
+          },
+          "ordi": "d7c6"
+        },
+        {
+          "fen": "rnb1k2r/pppnqppp/4p3/3pP3/3P4/2NB4/PPP2PPP/R2QK1NR b KQkq - 0 1",
+          "humain": {
+            "uci": "c7c5",
+            "pct": 45
+          },
+          "ordi": "a7a6"
+        },
+        {
+          "fen": "r2qkbnr/ppp2ppp/2np4/8/3PP3/5P1P/PP3P2/RNBQKB1R b KQkq - 0 1",
+          "humain": {
+            "uci": "g8f6",
+            "pct": 30
+          },
+          "ordi": "d6d5"
+        }
+      ]
+    },
+    {
+      "eloBracket": "1200-1599",
+      "positionsTested": 500,
+      "humanCalibratedAiTop1Pct": 70.2,
+      "humanCalibratedAiTop3Pct": 79,
+      "weakenedClassicalEngineTop1Pct": 39.4,
+      "weakenedClassicalEngineTop3Pct": 51.6,
+      "top1GainPoints": 30.8,
+      "sampleDisagreements": [
+        {
+          "fen": "r1bqkbnr/ppp2ppp/2n5/3p4/3Pp3/2PBP3/PP3PPP/RNBQK1NR w KQkq - 0 1",
+          "humain": {
+            "uci": "d3c2",
+            "pct": 76
+          },
+          "ordi": "d3f1"
+        },
+        {
+          "fen": "rnbqk1nr/pp2ppbp/6p1/4P3/3p4/5N2/PPP3PP/RNBQKB1R w KQkq - 0 1",
+          "humain": {
+            "uci": "d1d4",
+            "pct": 37
+          },
+          "ordi": "c2c3"
+        },
+        {
+          "fen": "r1bq1rk1/pppnppbp/3p1np1/8/2PPP3/2N2N2/PP2BPPP/R1BQK2R w KQ - 0 1",
+          "humain": {
+            "uci": "e1g1",
+            "pct": 76
+          },
+          "ordi": "d1c2"
+        },
+        {
+          "fen": "rn1qkbnr/pp2pppp/2p5/3p1b2/2PP4/1QN5/PP2PPPP/R1B1KBNR b KQkq - 0 1",
+          "humain": {
+            "uci": "d8b6",
+            "pct": 30
+          },
+          "ordi": "b8d7"
+        },
+        {
+          "fen": "rnb1kb1r/ppp1pppp/5n2/q7/3P4/2N2N2/PPP2PPP/R1BQKB1R b KQkq d3 0 1",
+          "humain": {
+            "uci": "c8g4",
+            "pct": 55
+          },
+          "ordi": "g7g6"
+        }
+      ]
+    }
+  ]
+}

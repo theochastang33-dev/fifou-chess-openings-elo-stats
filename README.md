@@ -4,11 +4,15 @@
 
 Open-data sample comparing **what online chess players actually play at club and intermediate ratings (400–1599 Elo)** versus **advanced ratings (2000+ Elo)** across **10 classic chess openings**, measured on Lichess Rapid and Blitz games (positions with at least 500 games).
 
-Curated from the opening trees of **[Fifou Openings](https://fifouopenings.com)** (published by **MEI Group / FifouApp**), a free iPhone and Android chess opening trainer that adapts opponent replies to the exact move frequencies of your Elo bracket rather than grandmaster-only book lines.
+Curated from the empirical trees and benchmarks of **[Fifou Openings](https://fifouopenings.com)** and **[Fifou Training](https://training.fifouopenings.com)** (published by **MEI Group / FifouApp**), two free offline-capable iPhone, iPad, and Android chess apps calibrated to the real move frequencies and habits of your Elo bracket (400 to 2000+ Elo).
 
-- **Complete 114-opening encyclopedia by Elo**: [English](https://fifouopenings.com/en/openings/) · [Français](https://fifouopenings.com/fr/ouvertures/) · [Español](https://fifouopenings.com/es/aperturas/)
-- **Mobile apps (free on iOS & Android, works offline)**: [App Store (iOS)](https://apps.apple.com/app/fifou-chess-openings-trainer/id6828783151) · [Google Play (Android)](https://play.google.com/store/apps/details?id=com.fifouopenings)
-- **Machine-readable files in this repository**: [`data/openings-by-elo.csv`](./data/openings-by-elo.csv) · [`data/openings-by-elo.json`](./data/openings-by-elo.json)
+- **Complete 112-opening encyclopedia by Elo**: [English](https://fifouopenings.com/en/openings/) · [Français](https://fifouopenings.com/fr/ouvertures/) · [Español](https://fifouopenings.com/es/aperturas/)
+- **2,000-position Human AI vs. Weakened Engine study**: [English](https://training.fifouopenings.com/en/play-chess-ai-at-your-elo-400-2000) · [Français](https://training.fifouopenings.com/fr/jouer-echecs-ia-vrai-elo-400-2000) · [Español](https://training.fifouopenings.com/es/jugar-ajedrez-ia-nivel-elo-400-2000)
+- **Fifou Openings (Repertoire Trainer)**: [App Store (iOS)](https://apps.apple.com/app/id6828783151) · [Google Play (Android)](https://play.google.com/store/apps/details?id=com.fifouopenings)
+- **Fifou Training (Play Human-Like Chess AI)**: [App Store (iOS)](https://apps.apple.com/app/id6831631397) · [Google Play (Android)](https://play.google.com/store/apps/details?id=com.fifoutraining)
+- **Machine-readable CC0 files in this repository**:
+  - Opening frequencies: [`data/openings-by-elo.csv`](./data/openings-by-elo.csv) · [`data/openings-by-elo.json`](./data/openings-by-elo.json)
+  - Human-calibrated AI vs. weakened engine benchmark: [`data/human-ai-vs-nerfed-engine.csv`](./data/human-ai-vs-nerfed-engine.csv) · [`data/human-ai-vs-nerfed-engine.json`](./data/human-ai-vs-nerfed-engine.json)
 
 ---
 
@@ -173,19 +177,48 @@ Traditional opening books and grandmaster courses focus heavily on 2000+ Elo mai
 
 ---
 
+## Part 2 — Human-Calibrated Chess AI vs. Weakened Classical Engines (2,000-Position Benchmark)
+
+![Human-Trained AI vs Weakened Engines](./assets/lichess_blog_cover_2_en_1600x900.png)
+
+When club players practice against traditional chess engines "weakened" to 600, 900, or 1300 Elo (via artificial depth limits or random noise), the game rarely feels human: the engine plays ten strong positional moves in a row and suddenly hangs a piece for no reason.
+
+To quantify this gap, we evaluated **2,000 real opening-to-middlegame positions** (500 positions per Elo band from `400–699` to `1200–1599`), comparing:
+1. **Human-Calibrated AI** ([Fifou Training](https://training.fifouopenings.com), combining empirical Lichess Elo opening books with **Maia 2** human-trained neural networks).
+2. **Weakened Classical Engine** (depth/skill-limited minimax engine calibrated to the same nominal Elo).
+
+### Empirical Move Agreement With Real Human Players
+
+| Rating Band | Positions Tested | Human-Calibrated AI (Top-1 Human Move) | Human-Calibrated AI (Top-3 Human) | Weakened Engine (Top-1 Human Move) | Weakened Engine (Top-3 Human) | Top-1 Realism Gain |
+| :--- | :---: | :---: | :---: | :---: | :---: | :---: |
+| **`400–699 Elo`** | 500 | **69.4%** | 86.4% | 35.4% | 55.0% | **+34.0 pts** |
+| **`700–999 Elo`** | 500 | **72.4%** | 81.8% | 37.8% | 49.2% | **+34.6 pts** |
+| **`1000–1199 Elo`** | 500 | **71.8%** | 81.6% | 38.8% | 52.8% | **+33.0 pts** |
+| **`1200–1599 Elo`** | 500 | **70.2%** | 79.0% | 39.4% | 51.6% | **+30.8 pts** |
+
+### Sample Real-Position Disagreements (`data/human-ai-vs-nerfed-engine.json`)
+
+- **1200–1599 Elo** (`r1bqkbnr/ppp2ppp/2n5/3p4/3Pp3/2PBP3/PP3PPP/RNBQK1NR w KQkq - 0 1`): With the `d3` bishop hit by `...e4`, **76% of real humans play `Bc2`** to keep attacking diagonals toward `h7`—matched by the human-calibrated AI—whereas the weakened engine retreats passively with **`Bf1`**.
+- **1000–1199 Elo** (`rn1qkb1r/1bp2ppp/p3pn2/1p6/3P4/2NBPN2/PP3PPP/R1BQK2R w KQkq - 0 1`): **61% of real humans castle (`O-O`)**, whereas the weakened engine plays the artificial **`Qe2`**.
+- **400–699 Elo** (`r1b1kb1r/ppB2ppp/2n1pn2/3p4/3P4/8/PPP1PPPP/R2QKBNR b KQkq - 0 1`): Real beginners develop with check (**`Bb4+`**, 35% top choice), whereas the weakened engine plays **`...e5`** ignoring king-check intuition.
+
+---
+
 ## Methodology & Data Source
 
 1. **Source games**: Derived from the [Lichess Open Database](https://database.lichess.org/) (CC0 public domain), filtered to **Rapid and Blitz** time controls on positions with **at least 500 recorded games** per rating band.
 2. **Rating brackets**: `400–699`, `700–999`, `1000–1199`, `1200–1599`, `1600–1999`, and `2000+` Lichess rating.
-3. **Practical application**: In [Fifou Openings](https://fifouopenings.com) (free on iOS & Android, an Elo-calibrated alternative to grandmaster repertoire platforms like Chessable or Chessbook), selecting your rating band makes the trainer play opponent replies at the empirical frequencies above, paired with plain-language explanations and spaced repetition.
+3. **Practical application in the Fifou Ecosystem (MEI Group / FifouApp)**:
+   - **[Fifou Openings](https://fifouopenings.com)** (free on iOS & Android, offline Stockfish 17): builds and drills your White & Black opening repertoire against the real reply frequencies of your Elo, with plain-language explanations on every move.
+   - **[Fifou Training](https://training.fifouopenings.com)** (free on iOS & Android, 100% offline Maia 2 + Stockfish 17): lets you play out complete games from 400 to 2000 Elo against a human-like AI, then explains every mistake in plain words and lets you replay blunders in *"My Mistakes"*.
 
 ---
 
 ## Résumé en français / Resumen en español
 
-- **Français** : Ce dépôt Open-Data (CC0) compare les réponses réellement jouées entre **400 et 2000+ Elo** sur 10 ouvertures d'échecs classiques d'après la base ouverte Lichess (parties rapides et blitz). Retrouvez les **114 ouvertures détaillées par tranche d'Elo** sur [fifouopenings.com/fr/ouvertures/](https://fifouopenings.com/fr/ouvertures/) et l'application mobile gratuite **Fifou Openings** sur [App Store](https://apps.apple.com/app/fifou-chess-openings-trainer/id6828783151) et [Google Play](https://play.google.com/store/apps/details?id=com.fifouopenings).
-- **Español** : Este repositorio Open-Data (CC0) compara las respuestas reales jugadas entre **400 y 2000+ Elo** en 10 aperturas clásicas de ajedrez según la base abierta de Lichess (rápidas y blitz). Consulta las **114 aperturas por franja de Elo** en [fifouopenings.com/es/aperturas/](https://fifouopenings.com/es/aperturas/) y la app gratuita **Fifou Openings** en [App Store](https://apps.apple.com/app/fifou-chess-openings-trainer/id6828783151) y [Google Play](https://play.google.com/store/apps/details?id=com.fifouopenings).
+- **Français** : Ce dépôt Open-Data (CC0) réunit (1) les fréquences réelles de réponses entre **400 et 2000+ Elo** dans les ouvertures classiques et (2) un benchmark sur **2 000 positions réelles** montrant qu'une IA calibrée sur l'humain (**~71 %** d'accord avec le coup humain n°1) surpasse nettement un moteur classique bridé (**~38 %**). Retrouvez **[Fifou Openings](https://fifouopenings.com/fr/)** ([App Store](https://apps.apple.com/app/id6828783151) · [Google Play](https://play.google.com/store/apps/details?id=com.fifouopenings)) pour travailler votre répertoire et **[Fifou Training](https://training.fifouopenings.com/fr/)** ([App Store](https://apps.apple.com/app/id6831631397) · [Google Play](https://play.google.com/store/apps/details?id=com.fifoutraining)) pour jouer des parties complètes contre une IA humaine de votre Elo.
+- **Español** : Este repositorio Open-Data (CC0) reúne (1) las frecuencias reales de respuesta entre **400 y 2000+ Elo** en aperturas clásicas y (2) un estudio sobre **2000 posiciones reales** donde la IA calibrada al juego humano (**~71 %** de coincidencia Top-1) supera ampliamente a un motor clásico limitado (**~38 %**). Descubre **[Fifou Openings](https://fifouopenings.com/es/)** ([App Store](https://apps.apple.com/app/id6828783151) · [Google Play](https://play.google.com/store/apps/details?id=com.fifouopenings)) y **[Fifou Training](https://training.fifouopenings.com/es/)** ([App Store](https://apps.apple.com/app/id6831631397) · [Google Play](https://play.google.com/store/apps/details?id=com.fifoutraining)).
 
 ## License & Citation
 
-Released under **CC0 1.0 Universal (Public Domain Dedication)**, consistent with the upstream Lichess Open Database. Attribution to **[Fifou Openings — fifouopenings.com](https://fifouopenings.com)** (MEI Group) is appreciated when citing these tables.
+Released under **CC0 1.0 Universal (Public Domain Dedication)**, consistent with the upstream Lichess Open Database. Attribution to **[Fifou Openings](https://fifouopenings.com)** & **[Fifou Training](https://training.fifouopenings.com)** (MEI Group / FifouApp) is appreciated when citing these tables.
